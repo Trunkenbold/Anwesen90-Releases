@@ -25,11 +25,17 @@ Benötigt wird ein 64-Bit-ARM-System mit grafischer Oberfläche. Öffne im Downl
 ```sh
 unzip Anwesen90-1.0.1-linux-arm64.zip -d "$HOME/Anwesen90-1.0.1"
 cd "$HOME/Anwesen90-1.0.1"
-chmod u+x run.sh anwesen90 game/agent game/anwesen90.arm64
-./run.sh
 ```
 
-Starte das Spiel künftig über `run.sh`. Das Profil liegt standardmäßig unter `~/.local/share/godot/app_userdata/Anwesen 90`. Die ARM64-Dateien wurden geprüft. Der Test auf echter Raspberry-Pi-Hardware steht noch aus.
+**Bereits installiert?** Öffne ein Terminal im entpackten Spielordner neben `run.sh`. Für Version 1.0.1 lädst du das [Installationsskript](https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/bb116db384c351f1531aebcba58758717f7b0522/install.sh) einmalig nach. Führe diesen Block ohne sudo aus:
+
+```sh
+curl -fsSL 'https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/bb116db384c351f1531aebcba58758717f7b0522/install.sh' -o install.sh &&
+echo '2dfe61c1dcc06cd7260fe493bc04cf5f0b9594f21b3bf21e320ca42e93cf8778  install.sh' | sha256sum -c - &&
+sh install.sh
+```
+
+Starte das Spiel per Doppelklick auf **Anwesen 90** auf dem Desktop. Falls gefragt, wähle „Start erlauben“. Lass den Spielordner am selben Ort. Bei späteren Paketen mit enthaltenem Skript reicht nach dem Entpacken `sh install.sh`. Das Profil liegt standardmäßig unter `~/.local/share/godot/app_userdata/Anwesen 90`. Die ARM64-Dateien wurden geprüft. Der Test auf echter Raspberry-Pi-Hardware steht noch aus.
 
 ## Künftige Updates
 
