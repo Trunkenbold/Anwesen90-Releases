@@ -1,53 +1,64 @@
 # Anwesen 90 · Am Mühlenhof
 
-**Version 1.0.1** bringt automatische Updates. Spielinhalte und Spielregeln bleiben unverändert.
+**Version 1.1.0** · Führe deine Familie durch vier Jahreszeiten und halte den Mühlenhof 90 Echtzeittage am Leben.
 
-[Windows x64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.0.1/Anwesen90-1.0.1-windows-x64.zip) · [Raspberry Pi / Linux ARM64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.0.1/Anwesen90-1.0.1-linux-arm64.zip)
+[Windows x64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.1.0/Anwesen90-1.1.0-windows-x64.zip) · [Raspberry Pi / Linux ARM64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.1.0/Anwesen90-1.1.0-linux-arm64.zip)
 
-Für die Installation genügt das ZIP deiner Plattform. Die Dateien „Source code“ enthalten kein Spiel.
+## Neu in Version 1.1.0
 
-## Wechsel von 1.0.0
+- **Erste Schritte** führen auf Wunsch vom Brunnen bis zur ersten Mission. Die Tipps lassen sich jederzeit im Menü ein- und ausblenden.
+- **Familie** zeigt persönliche Wochenwünsche und kleine Geschichten aus dem Hofbuch.
+- **Der Hof** hat jetzt Arbeitsanimationen, wechselndes Tageslicht und beleuchtete Fenster am Abend.
+- **Aufträge** starten direkt. Fortschrittsbalken, Restzeiten und das Ereignisjournal zeigen, wer arbeitet und was tatsächlich eingelagert wurde.
+- **Missionen** zeigen vor dem Aufbruch Rückkehrzeit, verbleibende Personen und aufklappbare Fundlisten.
+- **Touch-Bedienung** bietet einen gruppierten Lageplan, übersichtlichere Warnungen und den Inventarfilter „Auf Lager“.
+- **Raspberry Pi** erhält bei der Installation mit `sh install.sh` ein Desktop-Symbol.
 
-Beende das Spiel. Sichere zur Vorsicht deinen Profilordner und behalte den alten Programmordner. Entpacke die neue Version einmalig in einen **neuen, beschreibbaren Ordner**. Beim Start mit demselben Benutzerkonto übernimmt das Spiel deine bisherigen Spielstände und Einstellungen. Stelle vorhandene Verknüpfungen und Autostart auf den neuen Starter um.
+## Automatisch von 1.0.1 aktualisieren
+
+1. Starte die bisherige Version mit Internet über **anwesen90.exe** im Hauptordner oder **run.sh** auf dem Pi. Ein vorhandenes Desktop-Symbol funktioniert weiter.
+2. Öffne **Einstellungen** und scrolle zu **Updates**. Warte, bis das Update geprüft ist und der automatische Neustart angekündigt wird.
+3. Beende das Spiel über **Zum Desktop**. Der Starter sichert das Profil und öffnet die neue Version. Prüfe danach in den Einstellungen, ob **1.1.0** angezeigt wird.
+
+Die Prüfung erfolgt beim Start und alle sechs Stunden. Das Spiel bleibt offline nutzbar. Pausiere vor längeren Unterbrechungen, da die Spielzeit sonst weiterläuft.
+
+## Neuinstallation oder Wechsel von 1.0.0
+
+Wähle die ZIP-Datei deiner Plattform. Die automatisch erzeugten „Source code“-Archive enthalten kein Spiel. Version 1.0.0 benötigt einmalig die manuelle Installation. Beende das Spiel, sichere deinen Profilordner und behalte den bisherigen Programmordner. Entpacke die neue Version in einen eigenen, beschreibbaren Ordner. Das Spiel verwendet dein bisheriges Profil, wenn du mit demselben Benutzerkonto startest.
 
 ## Windows x64
 
-1. Lade das Windows-ZIP herunter und wähle per Rechtsklick **Alle extrahieren**.
-2. Öffne den entpackten Ordner und starte **anwesen90.exe** neben dem Ordner `game`. Lass den gesamten Ordner zusammen.
-3. Öffne die Einstellungen im Spiel. Unter **Updates** siehst du die installierte Version und den Status.
+1. Klicke mit der rechten Maustaste auf das ZIP und wähle **Alle extrahieren**.
+2. Starte **anwesen90.exe** im entpackten Hauptordner. Lass den Ordner `game` und die übrigen Dateien zusammen.
+3. Unter **Menü → Erste Schritte** kannst du dir die wichtigsten Orte zeigen lassen.
 
-Windows kann einen unbekannten Herausgeber melden. Die Pakete sind mit Ed25519 signiert, die EXE hat kein Authenticode-Zertifikat. Dein Profil liegt unter `%APPDATA%\Godot\app_userdata\Anwesen 90`.
+Dein Profil liegt unter `%APPDATA%\Godot\app_userdata\Anwesen 90`. Windows kann einen unbekannten Herausgeber melden. Die ZIP-Dateien sind mit Ed25519 signiert. Die EXE hat kein Authenticode-Zertifikat.
 
 ## Raspberry Pi / Linux ARM64
 
-Benötigt wird ein 64-Bit-ARM-System mit grafischer Oberfläche. Öffne im Downloadordner ein Terminal und führe als normaler Benutzer aus:
+Auf einem 64-Bit-ARM-System mit grafischer Oberfläche öffnest du ein Terminal im Downloadordner. Führe diese Befehle als normaler Benutzer ohne sudo aus.
 
 ```sh
-unzip Anwesen90-1.0.1-linux-arm64.zip -d "$HOME/Anwesen90-1.0.1"
-cd "$HOME/Anwesen90-1.0.1"
-```
-
-**Bereits installiert?** Öffne ein Terminal im entpackten Spielordner neben `run.sh`. Für Version 1.0.1 lädst du das [Installationsskript](https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/bb116db384c351f1531aebcba58758717f7b0522/install.sh) einmalig nach. Führe diesen Block ohne sudo aus:
-
-```sh
-curl -fsSL 'https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/bb116db384c351f1531aebcba58758717f7b0522/install.sh' -o install.sh &&
-echo '2dfe61c1dcc06cd7260fe493bc04cf5f0b9594f21b3bf21e320ca42e93cf8778  install.sh' | sha256sum -c - &&
+unzip Anwesen90-1.1.0-linux-arm64.zip -d "$HOME/Anwesen90-1.1.0"
+cd "$HOME/Anwesen90-1.1.0"
 sh install.sh
 ```
 
-Starte das Spiel per Doppelklick auf **Anwesen 90** auf dem Desktop. Falls gefragt, wähle „Start erlauben“. Lass den Spielordner am selben Ort. Bei späteren Paketen mit enthaltenem Skript reicht nach dem Entpacken `sh install.sh`. Das Profil liegt standardmäßig unter `~/.local/share/godot/app_userdata/Anwesen 90`. Die ARM64-Dateien wurden geprüft. Der Test auf echter Raspberry-Pi-Hardware steht noch aus.
+Starte das Spiel über **Anwesen 90** auf dem Desktop. Falls gefragt, wähle „Start erlauben“. Alternativ funktioniert `./run.sh` im Spielordner. Lass den Ordner an seinem Platz. Dein Profil liegt standardmäßig unter `~/.local/share/godot/app_userdata/Anwesen 90`.
 
-## Künftige Updates
+Bei einem automatischen Update von 1.0.1 bleibt die bisherige Verknüpfung gültig. Falls sie fehlt, speichere das [Installationsskript](https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/main/install.sh) neben dem ursprünglichen `run.sh` und führe dort `sh install.sh` aus.
 
-Der Starter prüft beim Start und alle sechs Stunden auf stabile Versionen. Du brauchst kein GitHub-Konto. Das Spiel funktioniert offline. Sobald ein Update bereitsteht, beende das Spiel regulär. Der Starter prüft Signatur und Prüfsumme, sichert das Profil und startet die neue Version automatisch. Bei fehlgeschlagenem Probestart stellt er den vorherigen Stand wieder her. Nach einem Stromausfall öffne denselben Starter erneut.
+Die ARM64-Architektur und das Installationsskript wurden geprüft. Der Test auf echter Raspberry-Pi-Hardware steht aus.
 
-## Integrität
+## Wiederherstellung und Prüfsummen
 
-Die jeweils passende `.zip.sig` findest du bei den [Release-Dateien](https://github.com/Trunkenbold/Anwesen90-Releases/releases/tag/anwesen90-v1.0.1). Für die Erstinstallation kannst du die SHA-256-Prüfsumme mit `Get-FileHash` in PowerShell oder `sha256sum` unter Linux vergleichen.
+Der Starter prüft Signatur und Prüfsumme vor dem Wechsel. Scheitert der Probestart, kehrt er zur vorherigen Version zurück. Öffne nach einer Unterbrechung denselben Starter erneut. Bewahre die Sicherungen neben dem Profilordner auf.
+
+Für die erste Installation kannst du die SHA-256-Werte mit `Get-FileHash` in PowerShell oder `sha256sum` unter Linux vergleichen. Die zugehörigen Signaturdateien stehen unter [Release 1.1.0](https://github.com/Trunkenbold/Anwesen90-Releases/releases/tag/anwesen90-v1.1.0).
 
 | Paket | SHA-256 |
 | --- | --- |
-| Windows x64 | `623e7dba7a2a543e07d0c87401bfa8e78f04727bf11e6be5e8beed5aa7617e91` |
-| Linux ARM64 | `31131902be0a762dba7e99b21bcee366c9f1e783eed673e758ec1857dff5dea8` |
+| Windows x64 | `426be70ba1c9d49304ca7b454c0cfedecec3ecb7fa6b411c92a441b3fbdd12fe` |
+| Linux ARM64 | `67825a62787f17f401030a5519a897a0b90bb436c2eb39999162ecb3a261f471` |
 
 Öffentlicher Ed25519-Schlüssel · `hO+BIVlIve220W79ZOZDy24aGLCexS03iEqQMIekpqg=`
