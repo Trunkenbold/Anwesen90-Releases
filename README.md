@@ -1,10 +1,12 @@
 # Anwesen 90 · Am Mühlenhof
 
-**Version 1.2.0** · Führe deine Familie durch vier Jahreszeiten und halte den Mühlenhof 90 Echtzeittage am Leben.
+**Version 1.2.1** · Führe deine Familie durch vier Jahreszeiten und halte den Mühlenhof 90 Echtzeittage am Leben.
 
-[Windows x64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.2.0/Anwesen90-1.2.0-windows-x64.zip) · [Raspberry Pi / Linux ARM64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.2.0/Anwesen90-1.2.0-linux-arm64.zip)
+[Windows x64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.2.1/Anwesen90-1.2.1-windows-x64.zip) · [Raspberry Pi / Linux ARM64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.2.1/Anwesen90-1.2.1-linux-arm64.zip)
 
-## Neu in Anwesen 90 · 1.2.0
+## Neu in Anwesen 90 · 1.2.1
+
+Nach einem geprüften Download bietet der Starter ab 1.2.1 „Jetzt neu starten“ oder „Später“ an. Unter Einstellungen kannst du das Angebot erneut öffnen. Auch beim normalen Beenden wird das Update installiert und das Spiel neu gestartet.
 
 Alle elf Bereiche sind ohne Menü erreichbar. Tippe auf die Türen im Herrenhaus oder auf die Wegweiser im Freien. Bei Platzmangel kannst du durch die Ziele blättern. Der Lageplan bleibt als Schnellzugriff erhalten.
 
@@ -18,11 +20,11 @@ Die Ortsauswahl ist freiwillig und zunächst ausgeschaltet. Bei der Suche erhalt
 
 [Wetterdaten und Sonnenzeiten von Open-Meteo](https://open-meteo.com/en/docs) und [Ortsdaten von GeoNames](https://www.geonames.org/) über Open-Meteo und Zippopotam.us. Für die Spielanzeige gerundet und in Wettereffekte übersetzt. [CC BY 4.0 für Wetterdaten](https://creativecommons.org/licenses/by/4.0/) und [GeoNames CC BY für Ortsdaten](https://www.geonames.org/export/). Die [kostenlose Open-Meteo-API](https://open-meteo.com/en/terms) ist nur für nichtkommerzielle Nutzung vorgesehen.
 
-## Automatisch von 1.0.1, 1.1.0 oder 1.1.1 aktualisieren
+## Automatisch von 1.0.1, 1.1.0, 1.1.1 oder 1.2.0 aktualisieren
 
 1. Starte die bisherige Version mit Internet über **anwesen90.exe** im Hauptordner oder **run.sh** auf dem Pi. Ein vorhandenes Desktop-Symbol funktioniert weiter.
 2. Öffne **Einstellungen** und scrolle zu **Updates**. Warte, bis das Update geprüft ist und der automatische Neustart angekündigt wird.
-3. Beende das Spiel über **Zum Desktop**. Der Starter sichert das Profil und öffnet die neue Version. Prüfe danach in den Einstellungen, ob **1.2.0** angezeigt wird.
+3. Beende das Spiel über **Zum Desktop**. Der Starter sichert das Profil und öffnet die neue Version. Prüfe danach in den Einstellungen, ob **1.2.1** angezeigt wird.
 
 Die Prüfung erfolgt beim Start und alle sechs Stunden. Das Spiel bleibt offline nutzbar. Pausiere vor längeren Unterbrechungen, da die Spielzeit sonst weiterläuft.
 
@@ -43,14 +45,14 @@ Dein Profil liegt unter `%APPDATA%\Godot\app_userdata\Anwesen 90`. Windows kann 
 Auf einem 64-Bit-ARM-System mit grafischer Oberfläche öffnest du ein Terminal im Downloadordner. Führe diese Befehle als normaler Benutzer ohne sudo aus.
 
 ```sh
-unzip Anwesen90-1.2.0-linux-arm64.zip -d "$HOME/Anwesen90-1.2.0"
-cd "$HOME/Anwesen90-1.2.0"
+unzip Anwesen90-1.2.1-linux-arm64.zip -d "$HOME/Anwesen90-1.2.1"
+cd "$HOME/Anwesen90-1.2.1"
 sh install.sh
 ```
 
 Starte das Spiel über **Anwesen 90** auf dem Desktop. Falls gefragt, wähle „Start erlauben“. Alternativ funktioniert `./run.sh` im Spielordner. Lass den Ordner an seinem Platz. Dein Profil liegt standardmäßig unter `~/.local/share/godot/app_userdata/Anwesen 90`.
 
-Bei einem automatischen Update von 1.0.1, 1.1.0 oder 1.1.1 bleibt die bisherige Verknüpfung gültig. Falls sie fehlt, speichere das [Installationsskript](https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/main/install.sh) neben dem ursprünglichen `run.sh` und führe dort `sh install.sh` aus.
+Bei einem automatischen Update von 1.0.1, 1.1.0, 1.1.1 oder 1.2.0 bleibt die bisherige Verknüpfung gültig. Falls sie fehlt, speichere das [Installationsskript](https://raw.githubusercontent.com/Trunkenbold/Anwesen90-Releases/main/install.sh) neben dem ursprünglichen `run.sh` und führe dort `sh install.sh` aus.
 
 Die ARM64-Architektur und das Installationsskript wurden geprüft. Der Test auf echter Raspberry-Pi-Hardware steht aus.
 
@@ -58,11 +60,11 @@ Die ARM64-Architektur und das Installationsskript wurden geprüft. Der Test auf 
 
 Der Starter prüft Signatur und Prüfsumme vor dem Wechsel. Scheitert der Probestart, kehrt er zur vorherigen Version zurück. Öffne nach einer Unterbrechung denselben Starter erneut. Bewahre die Sicherungen neben dem Profilordner auf.
 
-Für die erste Installation kannst du die SHA-256-Werte mit `Get-FileHash` in PowerShell oder `sha256sum` unter Linux vergleichen. Die zugehörigen Signaturdateien stehen unter [Release 1.2.0](https://github.com/Trunkenbold/Anwesen90-Releases/releases/tag/anwesen90-v1.2.0).
+Für die erste Installation kannst du die SHA-256-Werte mit `Get-FileHash` in PowerShell oder `sha256sum` unter Linux vergleichen. Die zugehörigen Signaturdateien stehen unter [Release 1.2.1](https://github.com/Trunkenbold/Anwesen90-Releases/releases/tag/anwesen90-v1.2.1).
 
 | Paket | SHA-256 |
 | --- | --- |
-| Windows x64 | `b2e007fc69c3a9598b950a1785e2ca8b0817681f9ff6ea0f5279a4e8e6a64fd1` |
-| Linux ARM64 | `37365382d09cca3888988109db671b8e3664f0088f670d4cc02897ae44da6f04` |
+| Windows x64 | `4da83caba011292ccacab87fbaab1059b7b5b5b23eac60b1e1ebd1fec2eef2d4` |
+| Linux ARM64 | `bb0642f85b2db1baa99df36d92abf8c1c973681bafff98101e3e48a68e264258` |
 
 Öffentlicher Ed25519-Schlüssel · `hO+BIVlIve220W79ZOZDy24aGLCexS03iEqQMIekpqg=`
