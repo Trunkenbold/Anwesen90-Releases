@@ -1,16 +1,8 @@
 # Anwesen 90 · Am Mühlenhof
 
-**Version 1.3.0** · Führe deine Familie durch vier Jahreszeiten und halte den Mühlenhof 90 Echtzeittage am Leben.
+**Version 1.4.0** · Führe deine Familie durch vier Jahreszeiten und halte den Mühlenhof 90 Echtzeittage am Leben.
 
-[Windows x64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.3.0/Anwesen90-1.3.0-windows-x64.zip) · [Raspberry Pi / Linux ARM64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.3.0/Anwesen90-1.3.0-linux-arm64.zip)
-
-## Neu in Anwesen 90 · 1.3.0
-
-- Deine Familie schlägt für Aufträge eine freie Person vor. Du kannst die Auswahl ändern. Erfolgreiche Arbeiten und Suchen fördern sechs Stärken. Die Vorteile reichen bis 10 %. Belegte frühere Abschlüsse aus dem Journal zählen mit.
-- Tippe oben auf einen der fünf Werte, um den Verlauf zu verstehen und passende Stationen zu öffnen. Missionen zeigen die erwartete Rückkehr nach Gerätezeit. Bei Pause gilt die Angabe für eine sofortige Fortsetzung. Zeitumstellungen außerhalb Mitteleuropas können die Prognose verschieben.
-- Saisonkleidung, zehn sichtbare Arbeitstätigkeiten, Tiere, Wind und Wasser beleben den Hof. Die Familie unterhält sich in Sprechblasen, die du abschalten kannst.
-- Nach mindestens 15 Minuten aktiver Abwesenheit fasst das Spiel relevante Änderungen zusammen. Pausierte Zeit zählt nicht.
-- Beim ersten Einstieg ohne hinterlegte Entscheidung kannst du einmalig Ortswetter wählen oder später in den Einstellungen aktivieren. Vorhandene Standorte bleiben erhalten.
+[Windows x64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.4.0/Anwesen90-1.4.0-windows-x64.zip) · [Raspberry Pi / Linux ARM64 herunterladen](https://github.com/Trunkenbold/Anwesen90-Releases/releases/download/anwesen90-v1.4.0/Anwesen90-1.4.0-linux-arm64.zip)
 
 ## Wetter und Sonnenzeiten am Wohnort
 
@@ -22,9 +14,9 @@ Die Ortsauswahl ist freiwillig und zunächst ausgeschaltet. Bei der Suche erhalt
 
 [Wetterdaten und Sonnenzeiten von Open-Meteo](https://open-meteo.com/en/docs) und [Ortsdaten von GeoNames](https://www.geonames.org/) über Open-Meteo und Zippopotam.us. Für die Spielanzeige gerundet und in Wettereffekte übersetzt. [CC BY 4.0 für Wetterdaten](https://creativecommons.org/licenses/by/4.0/) und [GeoNames CC BY für Ortsdaten](https://www.geonames.org/export/). Die [kostenlose Open-Meteo-API](https://open-meteo.com/en/terms) ist nur für nichtkommerzielle Nutzung vorgesehen.
 
-## Automatisches Update von 1.0.1 bis 1.2.1
+## Automatisches Update
 
-Starte das Spiel mit Internetverbindung über den bisherigen Starter. In 1.2.1 erscheint nach dem geprüften Download **Jetzt neu starten** oder **Später**. Über die Einstellungen kannst du das Angebot erneut öffnen. In älteren Versionen wartest du unter **Einstellungen → Updates** auf die Meldung und wählst **Zum Desktop**. Auch beim normalen Beenden wird das vorbereitete Update installiert. Der Starter sichert dein Profil und startet das Spiel neu. Prüfe danach unter **Updates** die Version 1.3.0.
+Starte das Spiel wie gewohnt mit Internetverbindung. Sobald der Download geprüft ist, wähle **Jetzt neu starten**. Mit **Später** kannst du weiterspielen und das Update über die Einstellungen erneut aufrufen. Bei älteren Versionen ohne Dialog warte unter **Einstellungen → Updates** auf die Meldung und wähle **Zum Desktop**. Der Starter sichert dein Profil und startet das Spiel nach der Installation neu.
 
 ## Neuinstallation oder Wechsel von 1.0.0
 
@@ -43,8 +35,8 @@ Dein Profil liegt unter `%APPDATA%\Godot\app_userdata\Anwesen 90`. Windows kann 
 Auf einem 64-Bit-ARM-System mit grafischer Oberfläche öffnest du ein Terminal im Downloadordner. Führe diese Befehle als normaler Benutzer ohne sudo aus.
 
 ```sh
-unzip Anwesen90-1.3.0-linux-arm64.zip -d "$HOME/Anwesen90-1.3.0"
-cd "$HOME/Anwesen90-1.3.0"
+unzip Anwesen90-1.4.0-linux-arm64.zip -d "$HOME/Anwesen90-1.4.0"
+cd "$HOME/Anwesen90-1.4.0"
 sh install.sh
 ```
 
@@ -58,11 +50,11 @@ Die ARM64-Architektur und das Installationsskript wurden geprüft. Der Test auf 
 
 Der Starter prüft Signatur und Prüfsumme vor dem Wechsel. Scheitert der Probestart, kehrt er zur vorherigen Version zurück. Öffne nach einer Unterbrechung denselben Starter erneut. Bewahre die Sicherungen neben dem Profilordner auf.
 
-Für die erste Installation kannst du die SHA-256-Werte mit `Get-FileHash` in PowerShell oder `sha256sum` unter Linux vergleichen. Die zugehörigen Signaturdateien stehen unter [Release 1.3.0](https://github.com/Trunkenbold/Anwesen90-Releases/releases/tag/anwesen90-v1.3.0).
+Für die erste Installation kannst du die SHA-256-Werte mit `Get-FileHash` in PowerShell oder `sha256sum` unter Linux vergleichen. Die zugehörigen Signaturdateien stehen unter [Release 1.4.0](https://github.com/Trunkenbold/Anwesen90-Releases/releases/tag/anwesen90-v1.4.0).
 
 | Paket | SHA-256 |
 | --- | --- |
-| Windows x64 | `62772c57d4866dc54eacf72137bdacd9f1bc81df583790752c751f20adf074a0` |
-| Linux ARM64 | `c5263045b35f9205f8383e3e296585dc1b25a92cb661183184c38ac77655c19c` |
+| Windows x64 | `8ba43eda90b57f0f3a60fcc369cfca407c2549edad7326d7e9ea3010aefdb55d` |
+| Linux ARM64 | `ac3ef299c953a7147b33ec47d959d60128a9369352beaf3052950a8345d6c890` |
 
 Öffentlicher Ed25519-Schlüssel · `hO+BIVlIve220W79ZOZDy24aGLCexS03iEqQMIekpqg=`
